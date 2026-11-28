@@ -119,14 +119,14 @@ def visibility_rule(name, start, end, cycle):
     return f"    @keyframes {name} {{ {on} {{ opacity: 1 }} {100*end/cycle:.6f}%, 100% {{ opacity: 0 }} }}"
 
 
-def render(font_dir, compact):
+def render(font_dir, compact, still=False):
     outlines = {}
     slides = []
     cues = []
     start = 0
     transcript = []
     width, height, credit_y = (384, 153, 137) if compact else (520, 140, 121)
-    for index, (key, film, lines) in enumerate(FILMS):
+    for index, (key, film, lines) in enumerate(FILMS[:1] if still else FILMS):
         full_line = " ".join(line[-1] for line in lines)
         transcript.append(f"{full_line} — {film}.")
         if not compact:
@@ -137,7 +137,8 @@ def render(font_dir, compact):
         erase_start = start + last * TYPE_MS + HOLD_MS
         end = erase_start + last * ERASE_MS
         cues.append((key, start, end))
-        slides.append(f'  <g id="{key}" class="slide" opacity="{int(index == 0)}" style="--cue:{key}">')
+        slide_style = "" if still else f' style="--cue:{key}"'
+        slides.append(f'  <g id="{key}" class="slide" opacity="{int(index == 0)}"{slide_style}>')
         rank = 0
         for text, transform, placements in shaped:
             slides.append(f'    <g class="line" aria-label={quoteattr(text)} transform="{transform}">')
@@ -145,12 +146,19 @@ def render(font_dir, compact):
             for glyph, x, y in placements:
                 cue = f"{key}-{rank}"
                 cues.append((cue, start + rank * TYPE_MS, erase_start + (last - rank) * ERASE_MS))
-                uses.append(f'<use style="--cue:{cue}" xlink:href="#{glyph}" x="{x:.2f}" y="{y:.2f}"/>')
+                style = "" if still else f' style="--cue:{cue}"'
+                uses.append(f'<use{style} xlink:href="#{glyph}" x="{x:.2f}" y="{y:.2f}"/>')
                 rank += 1
             slides.extend(["      " + "".join(uses), "    </g>"])
         slides.append(f'    <text class="credit" text-anchor="middle" x="{width//2}" y="{credit_y}">{escape(film)}</text>\n  </g>')
         start = end + GAP_MS
     defs = [f'    <path id="{glyph}" d="{d}"/>' for d, glyph in outlines.items()]
+    motion_css = [] if still else [
+        '    @media (prefers-reduced-motion: no-preference) {',
+        f'      .slide, .line use {{ animation: var(--cue) {start}ms step-end infinite }}',
+        '    }',
+        *(visibility_rule(*cue, start) for cue in cues),
+    ]
     return "\n".join([
         '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
         f'xml:lang="en" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title transcript">',
@@ -162,12 +170,8 @@ def render(font_dir, compact):
     @media (prefers-color-scheme: dark) {
       .line { fill: #e9e0ee }
       .credit { fill: #c0b5c9 }
-    }
-    @media (prefers-reduced-motion: no-preference) {
-'''.rstrip(),
-        f'      .slide, .line use {{ animation: var(--cue) {start}ms step-end infinite }}',
-        '    }',
-        *(visibility_rule(*cue, start) for cue in cues), '  </style>',
+    }''',
+        *motion_css, '  </style>',
         "  <defs>", *defs, "  </defs>", *slides, "</svg>", "",
     ])
 
@@ -179,5 +183,6 @@ if __name__ == "__main__":
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for name in ("wide", "compact"):
-        output = args.output_dir / f"film-typewriter-{name}.svg"
-        output.write_text(render(args.fonts, compact=name == "compact"), encoding="utf-8")
+        for variant in ("typewriter", "still"):
+            output = args.output_dir / f"film-{variant}-{name}.svg"
+            output.write_text(render(args.fonts, compact=name == "compact", still=variant == "still"), encoding="utf-8")
