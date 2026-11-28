@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="60" viewBox="0 0 324 60" role="img" aria-labelledby="title desc">
+  <title id="title">fhf 的双语签名</title>
+  <desc id="desc">Tech Otakus Save the World. Eight keys, one octave. This is for everyone, by Tim Berners-Lee. A good man.</desc>
+  <style>
+    .en { font: 600 19px Menlo, Consolas, monospace; fill: #44364f }
+    .zh { font: 14px -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #675e6d }
+    @media (prefers-color-scheme: dark) {
+      .en { fill: #ddd2e5 }
+      .zh { fill: #b9b1c2 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .line { animation: read 28s linear infinite }
+      .one { animation-delay: -1.4s }
+      .two { animation-delay: 5.6s }
+      .three { animation-delay: 12.6s }
+      .four { animation-delay: 19.6s }
+    }
+    @keyframes read {
+      0%        { opacity: 1; clip-path: inset(0 100% 0 0) }
+      4%, 22%   { opacity: 1; clip-path: inset(0 0 0 0) }
+      24.99%    { opacity: 1; clip-path: inset(0 100% 0 0) }
+      25%, 100% { opacity: 0; clip-path: inset(0 100% 0 0) }
+    }
+  </style>
+  <g class="line one">
+    <text class="en" x="1" y="22">Tech Otakus Save the World</text>
+    <text class="zh" x="1" y="48" lang="zh-CN">技术宅拯救世界。</text>
+  </g>
+  <g class="line two" opacity="0">
+    <text class="en" x="1" y="22">Eight keys, one octave.</text>
+    <text class="zh" x="1" y="48" lang="zh-CN">八个键，刚好一个八度。</text>
+  </g>
+  <g class="line three" opacity="0">
+    <text class="en" x="1" y="22">This is for everyone.</text>
+    <text class="zh" x="1" y="48" lang="zh-CN">这是给每一个人的。 · Tim Berners-Lee</text>
+  </g>
+  <g class="line four" opacity="0">
+    <text class="en" x="1" y="22">A good man.</text>
+    <text class="zh" x="1" y="48" lang="zh-CN">做个好人。</text>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="237" height="58" viewBox="0 0 237 58" role="img" aria-labelledby="title desc">
+  <title id="title">王维《山居秋暝》诗签</title>
+  <desc id="desc">明月松间照，清泉石上流。切换明暗主题，诗签会翻到另一句。</desc>
+  <style>
+    .verse { font: 20px "Songti SC", "Noto Serif CJK SC", "STSong", serif; fill: #35323b; letter-spacing: 1px }
+    .caption { font: 12px -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; fill: #68606d }
+    .rule { fill: #b4a3bb }
+    .link { fill: #665079; text-decoration: underline }
+    .moon { display: none }
+    @media (prefers-color-scheme: dark) {
+      .verse { fill: #e6e1e6 }
+      .caption { fill: #b9b2bd }
+      .rule { fill: #86738f }
+      .link { fill: #c9b5d9 }
+      .moon { display: inline }
+      .spring { display: none }
+    }
+  </style>
+  <rect class="rule" x="1" y="5" width="2" height="46" rx="1"/>
+  <text class="verse spring" x="15" y="24" lang="zh-CN">清泉石上流。</text>
+  <text class="verse moon" x="15" y="24" lang="zh-CN">明月松间照，</text>
+  <text class="caption" x="15" y="48" lang="zh-CN">王维《山居秋暝》<tspan dx="9" class="link">读全诗</tspan></text>
+</svg>
