@@ -9,9 +9,221 @@
       .credit { fill: #c0b5c9 }
     }
     @media (prefers-reduced-motion: no-preference) {
-      .slide { animation: cut 56s step-end infinite; animation-delay: var(--start) }
+      .slide, .line use { animation: var(--cue) 38150ms step-end infinite }
     }
-    @keyframes cut { 0% { opacity: 1 } 14.285714%, 100% { opacity: 0 } }
+    @keyframes potter { 0% { opacity: 1 } 18.715596%, 100% { opacity: 0 } }
+    @keyframes potter-0 { 0% { opacity: 1 } 18.715596%, 100% { opacity: 0 } }
+    @keyframes potter-1 { 0% { opacity: 0 } 0.136304% { opacity: 1 } 18.668414%, 100% { opacity: 0 } }
+    @keyframes potter-2 { 0% { opacity: 0 } 0.272608% { opacity: 1 } 18.621232%, 100% { opacity: 0 } }
+    @keyframes potter-3 { 0% { opacity: 0 } 0.408912% { opacity: 1 } 18.574050%, 100% { opacity: 0 } }
+    @keyframes potter-4 { 0% { opacity: 0 } 0.545216% { opacity: 1 } 18.526868%, 100% { opacity: 0 } }
+    @keyframes potter-5 { 0% { opacity: 0 } 0.681520% { opacity: 1 } 18.479685%, 100% { opacity: 0 } }
+    @keyframes potter-6 { 0% { opacity: 0 } 0.817824% { opacity: 1 } 18.432503%, 100% { opacity: 0 } }
+    @keyframes potter-7 { 0% { opacity: 0 } 0.954128% { opacity: 1 } 18.385321%, 100% { opacity: 0 } }
+    @keyframes potter-8 { 0% { opacity: 0 } 1.090433% { opacity: 1 } 18.338139%, 100% { opacity: 0 } }
+    @keyframes potter-9 { 0% { opacity: 0 } 1.226737% { opacity: 1 } 18.290957%, 100% { opacity: 0 } }
+    @keyframes potter-10 { 0% { opacity: 0 } 1.363041% { opacity: 1 } 18.243775%, 100% { opacity: 0 } }
+    @keyframes potter-11 { 0% { opacity: 0 } 1.499345% { opacity: 1 } 18.196592%, 100% { opacity: 0 } }
+    @keyframes potter-12 { 0% { opacity: 0 } 1.635649% { opacity: 1 } 18.149410%, 100% { opacity: 0 } }
+    @keyframes potter-13 { 0% { opacity: 0 } 1.771953% { opacity: 1 } 18.102228%, 100% { opacity: 0 } }
+    @keyframes potter-14 { 0% { opacity: 0 } 1.908257% { opacity: 1 } 18.055046%, 100% { opacity: 0 } }
+    @keyframes potter-15 { 0% { opacity: 0 } 2.044561% { opacity: 1 } 18.007864%, 100% { opacity: 0 } }
+    @keyframes potter-16 { 0% { opacity: 0 } 2.180865% { opacity: 1 } 17.960682%, 100% { opacity: 0 } }
+    @keyframes potter-17 { 0% { opacity: 0 } 2.317169% { opacity: 1 } 17.913499%, 100% { opacity: 0 } }
+    @keyframes potter-18 { 0% { opacity: 0 } 2.453473% { opacity: 1 } 17.866317%, 100% { opacity: 0 } }
+    @keyframes potter-19 { 0% { opacity: 0 } 2.589777% { opacity: 1 } 17.819135%, 100% { opacity: 0 } }
+    @keyframes potter-20 { 0% { opacity: 0 } 2.726081% { opacity: 1 } 17.771953%, 100% { opacity: 0 } }
+    @keyframes potter-21 { 0% { opacity: 0 } 2.862385% { opacity: 1 } 17.724771%, 100% { opacity: 0 } }
+    @keyframes potter-22 { 0% { opacity: 0 } 2.998689% { opacity: 1 } 17.677588%, 100% { opacity: 0 } }
+    @keyframes potter-23 { 0% { opacity: 0 } 3.134993% { opacity: 1 } 17.630406%, 100% { opacity: 0 } }
+    @keyframes potter-24 { 0% { opacity: 0 } 3.271298% { opacity: 1 } 17.583224%, 100% { opacity: 0 } }
+    @keyframes potter-25 { 0% { opacity: 0 } 3.407602% { opacity: 1 } 17.536042%, 100% { opacity: 0 } }
+    @keyframes potter-26 { 0% { opacity: 0 } 3.543906% { opacity: 1 } 17.488860%, 100% { opacity: 0 } }
+    @keyframes potter-27 { 0% { opacity: 0 } 3.680210% { opacity: 1 } 17.441678%, 100% { opacity: 0 } }
+    @keyframes potter-28 { 0% { opacity: 0 } 3.816514% { opacity: 1 } 17.394495%, 100% { opacity: 0 } }
+    @keyframes potter-29 { 0% { opacity: 0 } 3.952818% { opacity: 1 } 17.347313%, 100% { opacity: 0 } }
+    @keyframes potter-30 { 0% { opacity: 0 } 4.089122% { opacity: 1 } 17.300131%, 100% { opacity: 0 } }
+    @keyframes potter-31 { 0% { opacity: 0 } 4.225426% { opacity: 1 } 17.252949%, 100% { opacity: 0 } }
+    @keyframes potter-32 { 0% { opacity: 0 } 4.361730% { opacity: 1 } 17.205767%, 100% { opacity: 0 } }
+    @keyframes potter-33 { 0% { opacity: 0 } 4.498034% { opacity: 1 } 17.158585%, 100% { opacity: 0 } }
+    @keyframes potter-34 { 0% { opacity: 0 } 4.634338% { opacity: 1 } 17.111402%, 100% { opacity: 0 } }
+    @keyframes potter-35 { 0% { opacity: 0 } 4.770642% { opacity: 1 } 17.064220%, 100% { opacity: 0 } }
+    @keyframes potter-36 { 0% { opacity: 0 } 4.906946% { opacity: 1 } 17.017038%, 100% { opacity: 0 } }
+    @keyframes potter-37 { 0% { opacity: 0 } 5.043250% { opacity: 1 } 16.969856%, 100% { opacity: 0 } }
+    @keyframes potter-38 { 0% { opacity: 0 } 5.179554% { opacity: 1 } 16.922674%, 100% { opacity: 0 } }
+    @keyframes potter-39 { 0% { opacity: 0 } 5.315858% { opacity: 1 } 16.875491%, 100% { opacity: 0 } }
+    @keyframes potter-40 { 0% { opacity: 0 } 5.452163% { opacity: 1 } 16.828309%, 100% { opacity: 0 } }
+    @keyframes potter-41 { 0% { opacity: 0 } 5.588467% { opacity: 1 } 16.781127%, 100% { opacity: 0 } }
+    @keyframes potter-42 { 0% { opacity: 0 } 5.724771% { opacity: 1 } 16.733945%, 100% { opacity: 0 } }
+    @keyframes potter-43 { 0% { opacity: 0 } 5.861075% { opacity: 1 } 16.686763%, 100% { opacity: 0 } }
+    @keyframes potter-44 { 0% { opacity: 0 } 5.997379% { opacity: 1 } 16.639581%, 100% { opacity: 0 } }
+    @keyframes potter-45 { 0% { opacity: 0 } 6.133683% { opacity: 1 } 16.592398%, 100% { opacity: 0 } }
+    @keyframes potter-46 { 0% { opacity: 0 } 6.269987% { opacity: 1 } 16.545216%, 100% { opacity: 0 } }
+    @keyframes potter-47 { 0% { opacity: 0 } 6.406291% { opacity: 1 } 16.498034%, 100% { opacity: 0 } }
+    @keyframes potter-48 { 0% { opacity: 0 } 6.542595% { opacity: 1 } 16.450852%, 100% { opacity: 0 } }
+    @keyframes potter-49 { 0% { opacity: 0 } 6.678899% { opacity: 1 } 16.403670%, 100% { opacity: 0 } }
+    @keyframes potter-50 { 0% { opacity: 0 } 6.815203% { opacity: 1 } 16.356488%, 100% { opacity: 0 } }
+    @keyframes potter-51 { 0% { opacity: 0 } 6.951507% { opacity: 1 } 16.309305%, 100% { opacity: 0 } }
+    @keyframes potter-52 { 0% { opacity: 0 } 7.087811% { opacity: 1 } 16.262123%, 100% { opacity: 0 } }
+    @keyframes potter-53 { 0% { opacity: 0 } 7.224115% { opacity: 1 } 16.214941%, 100% { opacity: 0 } }
+    @keyframes potter-54 { 0% { opacity: 0 } 7.360419% { opacity: 1 } 16.167759%, 100% { opacity: 0 } }
+    @keyframes potter-55 { 0% { opacity: 0 } 7.496723% { opacity: 1 } 16.120577%, 100% { opacity: 0 } }
+    @keyframes potter-56 { 0% { opacity: 0 } 7.633028% { opacity: 1 } 16.073394%, 100% { opacity: 0 } }
+    @keyframes casablanca { 0% { opacity: 0 } 19.344692% { opacity: 1 } 31.821756%, 100% { opacity: 0 } }
+    @keyframes casablanca-0 { 0% { opacity: 0 } 19.344692% { opacity: 1 } 31.821756%, 100% { opacity: 0 } }
+    @keyframes casablanca-1 { 0% { opacity: 0 } 19.480996% { opacity: 1 } 31.774574%, 100% { opacity: 0 } }
+    @keyframes casablanca-2 { 0% { opacity: 0 } 19.617300% { opacity: 1 } 31.727392%, 100% { opacity: 0 } }
+    @keyframes casablanca-3 { 0% { opacity: 0 } 19.753604% { opacity: 1 } 31.680210%, 100% { opacity: 0 } }
+    @keyframes casablanca-4 { 0% { opacity: 0 } 19.889908% { opacity: 1 } 31.633028%, 100% { opacity: 0 } }
+    @keyframes casablanca-5 { 0% { opacity: 0 } 20.026212% { opacity: 1 } 31.585845%, 100% { opacity: 0 } }
+    @keyframes casablanca-6 { 0% { opacity: 0 } 20.162516% { opacity: 1 } 31.538663%, 100% { opacity: 0 } }
+    @keyframes casablanca-7 { 0% { opacity: 0 } 20.298820% { opacity: 1 } 31.491481%, 100% { opacity: 0 } }
+    @keyframes casablanca-8 { 0% { opacity: 0 } 20.435125% { opacity: 1 } 31.444299%, 100% { opacity: 0 } }
+    @keyframes casablanca-9 { 0% { opacity: 0 } 20.571429% { opacity: 1 } 31.397117%, 100% { opacity: 0 } }
+    @keyframes casablanca-10 { 0% { opacity: 0 } 20.707733% { opacity: 1 } 31.349934%, 100% { opacity: 0 } }
+    @keyframes casablanca-11 { 0% { opacity: 0 } 20.844037% { opacity: 1 } 31.302752%, 100% { opacity: 0 } }
+    @keyframes casablanca-12 { 0% { opacity: 0 } 20.980341% { opacity: 1 } 31.255570%, 100% { opacity: 0 } }
+    @keyframes casablanca-13 { 0% { opacity: 0 } 21.116645% { opacity: 1 } 31.208388%, 100% { opacity: 0 } }
+    @keyframes casablanca-14 { 0% { opacity: 0 } 21.252949% { opacity: 1 } 31.161206%, 100% { opacity: 0 } }
+    @keyframes casablanca-15 { 0% { opacity: 0 } 21.389253% { opacity: 1 } 31.114024%, 100% { opacity: 0 } }
+    @keyframes casablanca-16 { 0% { opacity: 0 } 21.525557% { opacity: 1 } 31.066841%, 100% { opacity: 0 } }
+    @keyframes casablanca-17 { 0% { opacity: 0 } 21.661861% { opacity: 1 } 31.019659%, 100% { opacity: 0 } }
+    @keyframes casablanca-18 { 0% { opacity: 0 } 21.798165% { opacity: 1 } 30.972477%, 100% { opacity: 0 } }
+    @keyframes casablanca-19 { 0% { opacity: 0 } 21.934469% { opacity: 1 } 30.925295%, 100% { opacity: 0 } }
+    @keyframes casablanca-20 { 0% { opacity: 0 } 22.070773% { opacity: 1 } 30.878113%, 100% { opacity: 0 } }
+    @keyframes casablanca-21 { 0% { opacity: 0 } 22.207077% { opacity: 1 } 30.830931%, 100% { opacity: 0 } }
+    @keyframes casablanca-22 { 0% { opacity: 0 } 22.343381% { opacity: 1 } 30.783748%, 100% { opacity: 0 } }
+    @keyframes forrest { 0% { opacity: 0 } 32.450852% { opacity: 1 } 51.349934%, 100% { opacity: 0 } }
+    @keyframes forrest-0 { 0% { opacity: 0 } 32.450852% { opacity: 1 } 51.349934%, 100% { opacity: 0 } }
+    @keyframes forrest-1 { 0% { opacity: 0 } 32.587156% { opacity: 1 } 51.302752%, 100% { opacity: 0 } }
+    @keyframes forrest-2 { 0% { opacity: 0 } 32.723460% { opacity: 1 } 51.255570%, 100% { opacity: 0 } }
+    @keyframes forrest-3 { 0% { opacity: 0 } 32.859764% { opacity: 1 } 51.208388%, 100% { opacity: 0 } }
+    @keyframes forrest-4 { 0% { opacity: 0 } 32.996068% { opacity: 1 } 51.161206%, 100% { opacity: 0 } }
+    @keyframes forrest-5 { 0% { opacity: 0 } 33.132372% { opacity: 1 } 51.114024%, 100% { opacity: 0 } }
+    @keyframes forrest-6 { 0% { opacity: 0 } 33.268676% { opacity: 1 } 51.066841%, 100% { opacity: 0 } }
+    @keyframes forrest-7 { 0% { opacity: 0 } 33.404980% { opacity: 1 } 51.019659%, 100% { opacity: 0 } }
+    @keyframes forrest-8 { 0% { opacity: 0 } 33.541284% { opacity: 1 } 50.972477%, 100% { opacity: 0 } }
+    @keyframes forrest-9 { 0% { opacity: 0 } 33.677588% { opacity: 1 } 50.925295%, 100% { opacity: 0 } }
+    @keyframes forrest-10 { 0% { opacity: 0 } 33.813893% { opacity: 1 } 50.878113%, 100% { opacity: 0 } }
+    @keyframes forrest-11 { 0% { opacity: 0 } 33.950197% { opacity: 1 } 50.830931%, 100% { opacity: 0 } }
+    @keyframes forrest-12 { 0% { opacity: 0 } 34.086501% { opacity: 1 } 50.783748%, 100% { opacity: 0 } }
+    @keyframes forrest-13 { 0% { opacity: 0 } 34.222805% { opacity: 1 } 50.736566%, 100% { opacity: 0 } }
+    @keyframes forrest-14 { 0% { opacity: 0 } 34.359109% { opacity: 1 } 50.689384%, 100% { opacity: 0 } }
+    @keyframes forrest-15 { 0% { opacity: 0 } 34.495413% { opacity: 1 } 50.642202%, 100% { opacity: 0 } }
+    @keyframes forrest-16 { 0% { opacity: 0 } 34.631717% { opacity: 1 } 50.595020%, 100% { opacity: 0 } }
+    @keyframes forrest-17 { 0% { opacity: 0 } 34.768021% { opacity: 1 } 50.547837%, 100% { opacity: 0 } }
+    @keyframes forrest-18 { 0% { opacity: 0 } 34.904325% { opacity: 1 } 50.500655%, 100% { opacity: 0 } }
+    @keyframes forrest-19 { 0% { opacity: 0 } 35.040629% { opacity: 1 } 50.453473%, 100% { opacity: 0 } }
+    @keyframes forrest-20 { 0% { opacity: 0 } 35.176933% { opacity: 1 } 50.406291%, 100% { opacity: 0 } }
+    @keyframes forrest-21 { 0% { opacity: 0 } 35.313237% { opacity: 1 } 50.359109%, 100% { opacity: 0 } }
+    @keyframes forrest-22 { 0% { opacity: 0 } 35.449541% { opacity: 1 } 50.311927%, 100% { opacity: 0 } }
+    @keyframes forrest-23 { 0% { opacity: 0 } 35.585845% { opacity: 1 } 50.264744%, 100% { opacity: 0 } }
+    @keyframes forrest-24 { 0% { opacity: 0 } 35.722149% { opacity: 1 } 50.217562%, 100% { opacity: 0 } }
+    @keyframes forrest-25 { 0% { opacity: 0 } 35.858453% { opacity: 1 } 50.170380%, 100% { opacity: 0 } }
+    @keyframes forrest-26 { 0% { opacity: 0 } 35.994758% { opacity: 1 } 50.123198%, 100% { opacity: 0 } }
+    @keyframes forrest-27 { 0% { opacity: 0 } 36.131062% { opacity: 1 } 50.076016%, 100% { opacity: 0 } }
+    @keyframes forrest-28 { 0% { opacity: 0 } 36.267366% { opacity: 1 } 50.028834%, 100% { opacity: 0 } }
+    @keyframes forrest-29 { 0% { opacity: 0 } 36.403670% { opacity: 1 } 49.981651%, 100% { opacity: 0 } }
+    @keyframes forrest-30 { 0% { opacity: 0 } 36.539974% { opacity: 1 } 49.934469%, 100% { opacity: 0 } }
+    @keyframes forrest-31 { 0% { opacity: 0 } 36.676278% { opacity: 1 } 49.887287%, 100% { opacity: 0 } }
+    @keyframes forrest-32 { 0% { opacity: 0 } 36.812582% { opacity: 1 } 49.840105%, 100% { opacity: 0 } }
+    @keyframes forrest-33 { 0% { opacity: 0 } 36.948886% { opacity: 1 } 49.792923%, 100% { opacity: 0 } }
+    @keyframes forrest-34 { 0% { opacity: 0 } 37.085190% { opacity: 1 } 49.745740%, 100% { opacity: 0 } }
+    @keyframes forrest-35 { 0% { opacity: 0 } 37.221494% { opacity: 1 } 49.698558%, 100% { opacity: 0 } }
+    @keyframes forrest-36 { 0% { opacity: 0 } 37.357798% { opacity: 1 } 49.651376%, 100% { opacity: 0 } }
+    @keyframes forrest-37 { 0% { opacity: 0 } 37.494102% { opacity: 1 } 49.604194%, 100% { opacity: 0 } }
+    @keyframes forrest-38 { 0% { opacity: 0 } 37.630406% { opacity: 1 } 49.557012%, 100% { opacity: 0 } }
+    @keyframes forrest-39 { 0% { opacity: 0 } 37.766710% { opacity: 1 } 49.509830%, 100% { opacity: 0 } }
+    @keyframes forrest-40 { 0% { opacity: 0 } 37.903014% { opacity: 1 } 49.462647%, 100% { opacity: 0 } }
+    @keyframes forrest-41 { 0% { opacity: 0 } 38.039318% { opacity: 1 } 49.415465%, 100% { opacity: 0 } }
+    @keyframes forrest-42 { 0% { opacity: 0 } 38.175623% { opacity: 1 } 49.368283%, 100% { opacity: 0 } }
+    @keyframes forrest-43 { 0% { opacity: 0 } 38.311927% { opacity: 1 } 49.321101%, 100% { opacity: 0 } }
+    @keyframes forrest-44 { 0% { opacity: 0 } 38.448231% { opacity: 1 } 49.273919%, 100% { opacity: 0 } }
+    @keyframes forrest-45 { 0% { opacity: 0 } 38.584535% { opacity: 1 } 49.226737%, 100% { opacity: 0 } }
+    @keyframes forrest-46 { 0% { opacity: 0 } 38.720839% { opacity: 1 } 49.179554%, 100% { opacity: 0 } }
+    @keyframes forrest-47 { 0% { opacity: 0 } 38.857143% { opacity: 1 } 49.132372%, 100% { opacity: 0 } }
+    @keyframes forrest-48 { 0% { opacity: 0 } 38.993447% { opacity: 1 } 49.085190%, 100% { opacity: 0 } }
+    @keyframes forrest-49 { 0% { opacity: 0 } 39.129751% { opacity: 1 } 49.038008%, 100% { opacity: 0 } }
+    @keyframes forrest-50 { 0% { opacity: 0 } 39.266055% { opacity: 1 } 48.990826%, 100% { opacity: 0 } }
+    @keyframes forrest-51 { 0% { opacity: 0 } 39.402359% { opacity: 1 } 48.943644%, 100% { opacity: 0 } }
+    @keyframes forrest-52 { 0% { opacity: 0 } 39.538663% { opacity: 1 } 48.896461%, 100% { opacity: 0 } }
+    @keyframes forrest-53 { 0% { opacity: 0 } 39.674967% { opacity: 1 } 48.849279%, 100% { opacity: 0 } }
+    @keyframes forrest-54 { 0% { opacity: 0 } 39.811271% { opacity: 1 } 48.802097%, 100% { opacity: 0 } }
+    @keyframes forrest-55 { 0% { opacity: 0 } 39.947575% { opacity: 1 } 48.754915%, 100% { opacity: 0 } }
+    @keyframes forrest-56 { 0% { opacity: 0 } 40.083879% { opacity: 1 } 48.707733%, 100% { opacity: 0 } }
+    @keyframes forrest-57 { 0% { opacity: 0 } 40.220183% { opacity: 1 } 48.660550%, 100% { opacity: 0 } }
+    @keyframes starwars { 0% { opacity: 0 } 51.979030% { opacity: 1 } 64.089122%, 100% { opacity: 0 } }
+    @keyframes starwars-0 { 0% { opacity: 0 } 51.979030% { opacity: 1 } 64.089122%, 100% { opacity: 0 } }
+    @keyframes starwars-1 { 0% { opacity: 0 } 52.115334% { opacity: 1 } 64.041940%, 100% { opacity: 0 } }
+    @keyframes starwars-2 { 0% { opacity: 0 } 52.251638% { opacity: 1 } 63.994758%, 100% { opacity: 0 } }
+    @keyframes starwars-3 { 0% { opacity: 0 } 52.387942% { opacity: 1 } 63.947575%, 100% { opacity: 0 } }
+    @keyframes starwars-4 { 0% { opacity: 0 } 52.524246% { opacity: 1 } 63.900393%, 100% { opacity: 0 } }
+    @keyframes starwars-5 { 0% { opacity: 0 } 52.660550% { opacity: 1 } 63.853211%, 100% { opacity: 0 } }
+    @keyframes starwars-6 { 0% { opacity: 0 } 52.796855% { opacity: 1 } 63.806029%, 100% { opacity: 0 } }
+    @keyframes starwars-7 { 0% { opacity: 0 } 52.933159% { opacity: 1 } 63.758847%, 100% { opacity: 0 } }
+    @keyframes starwars-8 { 0% { opacity: 0 } 53.069463% { opacity: 1 } 63.711664%, 100% { opacity: 0 } }
+    @keyframes starwars-9 { 0% { opacity: 0 } 53.205767% { opacity: 1 } 63.664482%, 100% { opacity: 0 } }
+    @keyframes starwars-10 { 0% { opacity: 0 } 53.342071% { opacity: 1 } 63.617300%, 100% { opacity: 0 } }
+    @keyframes starwars-11 { 0% { opacity: 0 } 53.478375% { opacity: 1 } 63.570118%, 100% { opacity: 0 } }
+    @keyframes starwars-12 { 0% { opacity: 0 } 53.614679% { opacity: 1 } 63.522936%, 100% { opacity: 0 } }
+    @keyframes starwars-13 { 0% { opacity: 0 } 53.750983% { opacity: 1 } 63.475754%, 100% { opacity: 0 } }
+    @keyframes starwars-14 { 0% { opacity: 0 } 53.887287% { opacity: 1 } 63.428571%, 100% { opacity: 0 } }
+    @keyframes starwars-15 { 0% { opacity: 0 } 54.023591% { opacity: 1 } 63.381389%, 100% { opacity: 0 } }
+    @keyframes starwars-16 { 0% { opacity: 0 } 54.159895% { opacity: 1 } 63.334207%, 100% { opacity: 0 } }
+    @keyframes starwars-17 { 0% { opacity: 0 } 54.296199% { opacity: 1 } 63.287025%, 100% { opacity: 0 } }
+    @keyframes starwars-18 { 0% { opacity: 0 } 54.432503% { opacity: 1 } 63.239843%, 100% { opacity: 0 } }
+    @keyframes starwars-19 { 0% { opacity: 0 } 54.568807% { opacity: 1 } 63.192661%, 100% { opacity: 0 } }
+    @keyframes starwars-20 { 0% { opacity: 0 } 54.705111% { opacity: 1 } 63.145478%, 100% { opacity: 0 } }
+    @keyframes oz { 0% { opacity: 0 } 64.718218% { opacity: 1 } 77.011796%, 100% { opacity: 0 } }
+    @keyframes oz-0 { 0% { opacity: 0 } 64.718218% { opacity: 1 } 77.011796%, 100% { opacity: 0 } }
+    @keyframes oz-1 { 0% { opacity: 0 } 64.854522% { opacity: 1 } 76.964613%, 100% { opacity: 0 } }
+    @keyframes oz-2 { 0% { opacity: 0 } 64.990826% { opacity: 1 } 76.917431%, 100% { opacity: 0 } }
+    @keyframes oz-3 { 0% { opacity: 0 } 65.127130% { opacity: 1 } 76.870249%, 100% { opacity: 0 } }
+    @keyframes oz-4 { 0% { opacity: 0 } 65.263434% { opacity: 1 } 76.823067%, 100% { opacity: 0 } }
+    @keyframes oz-5 { 0% { opacity: 0 } 65.399738% { opacity: 1 } 76.775885%, 100% { opacity: 0 } }
+    @keyframes oz-6 { 0% { opacity: 0 } 65.536042% { opacity: 1 } 76.728702%, 100% { opacity: 0 } }
+    @keyframes oz-7 { 0% { opacity: 0 } 65.672346% { opacity: 1 } 76.681520%, 100% { opacity: 0 } }
+    @keyframes oz-8 { 0% { opacity: 0 } 65.808650% { opacity: 1 } 76.634338%, 100% { opacity: 0 } }
+    @keyframes oz-9 { 0% { opacity: 0 } 65.944954% { opacity: 1 } 76.587156%, 100% { opacity: 0 } }
+    @keyframes oz-10 { 0% { opacity: 0 } 66.081258% { opacity: 1 } 76.539974%, 100% { opacity: 0 } }
+    @keyframes oz-11 { 0% { opacity: 0 } 66.217562% { opacity: 1 } 76.492792%, 100% { opacity: 0 } }
+    @keyframes oz-12 { 0% { opacity: 0 } 66.353866% { opacity: 1 } 76.445609%, 100% { opacity: 0 } }
+    @keyframes oz-13 { 0% { opacity: 0 } 66.490170% { opacity: 1 } 76.398427%, 100% { opacity: 0 } }
+    @keyframes oz-14 { 0% { opacity: 0 } 66.626474% { opacity: 1 } 76.351245%, 100% { opacity: 0 } }
+    @keyframes oz-15 { 0% { opacity: 0 } 66.762779% { opacity: 1 } 76.304063%, 100% { opacity: 0 } }
+    @keyframes oz-16 { 0% { opacity: 0 } 66.899083% { opacity: 1 } 76.256881%, 100% { opacity: 0 } }
+    @keyframes oz-17 { 0% { opacity: 0 } 67.035387% { opacity: 1 } 76.209699%, 100% { opacity: 0 } }
+    @keyframes oz-18 { 0% { opacity: 0 } 67.171691% { opacity: 1 } 76.162516%, 100% { opacity: 0 } }
+    @keyframes oz-19 { 0% { opacity: 0 } 67.307995% { opacity: 1 } 76.115334%, 100% { opacity: 0 } }
+    @keyframes oz-20 { 0% { opacity: 0 } 67.444299% { opacity: 1 } 76.068152%, 100% { opacity: 0 } }
+    @keyframes oz-21 { 0% { opacity: 0 } 67.580603% { opacity: 1 } 76.020970%, 100% { opacity: 0 } }
+    @keyframes et { 0% { opacity: 0 } 77.640891% { opacity: 1 } 88.466579%, 100% { opacity: 0 } }
+    @keyframes et-0 { 0% { opacity: 0 } 77.640891% { opacity: 1 } 88.466579%, 100% { opacity: 0 } }
+    @keyframes et-1 { 0% { opacity: 0 } 77.777195% { opacity: 1 } 88.419397%, 100% { opacity: 0 } }
+    @keyframes et-2 { 0% { opacity: 0 } 77.913499% { opacity: 1 } 88.372215%, 100% { opacity: 0 } }
+    @keyframes et-3 { 0% { opacity: 0 } 78.049803% { opacity: 1 } 88.325033%, 100% { opacity: 0 } }
+    @keyframes et-4 { 0% { opacity: 0 } 78.186107% { opacity: 1 } 88.277851%, 100% { opacity: 0 } }
+    @keyframes et-5 { 0% { opacity: 0 } 78.322412% { opacity: 1 } 88.230668%, 100% { opacity: 0 } }
+    @keyframes et-6 { 0% { opacity: 0 } 78.458716% { opacity: 1 } 88.183486%, 100% { opacity: 0 } }
+    @keyframes et-7 { 0% { opacity: 0 } 78.595020% { opacity: 1 } 88.136304%, 100% { opacity: 0 } }
+    @keyframes et-8 { 0% { opacity: 0 } 78.731324% { opacity: 1 } 88.089122%, 100% { opacity: 0 } }
+    @keyframes et-9 { 0% { opacity: 0 } 78.867628% { opacity: 1 } 88.041940%, 100% { opacity: 0 } }
+    @keyframes et-10 { 0% { opacity: 0 } 79.003932% { opacity: 1 } 87.994758%, 100% { opacity: 0 } }
+    @keyframes et-11 { 0% { opacity: 0 } 79.140236% { opacity: 1 } 87.947575%, 100% { opacity: 0 } }
+    @keyframes et-12 { 0% { opacity: 0 } 79.276540% { opacity: 1 } 87.900393%, 100% { opacity: 0 } }
+    @keyframes et-13 { 0% { opacity: 0 } 79.412844% { opacity: 1 } 87.853211%, 100% { opacity: 0 } }
+    @keyframes terminator { 0% { opacity: 0 } 89.095675% { opacity: 1 } 99.370904%, 100% { opacity: 0 } }
+    @keyframes terminator-0 { 0% { opacity: 0 } 89.095675% { opacity: 1 } 99.370904%, 100% { opacity: 0 } }
+    @keyframes terminator-1 { 0% { opacity: 0 } 89.231979% { opacity: 1 } 99.323722%, 100% { opacity: 0 } }
+    @keyframes terminator-2 { 0% { opacity: 0 } 89.368283% { opacity: 1 } 99.276540%, 100% { opacity: 0 } }
+    @keyframes terminator-3 { 0% { opacity: 0 } 89.504587% { opacity: 1 } 99.229358%, 100% { opacity: 0 } }
+    @keyframes terminator-4 { 0% { opacity: 0 } 89.640891% { opacity: 1 } 99.182176%, 100% { opacity: 0 } }
+    @keyframes terminator-5 { 0% { opacity: 0 } 89.777195% { opacity: 1 } 99.134993%, 100% { opacity: 0 } }
+    @keyframes terminator-6 { 0% { opacity: 0 } 89.913499% { opacity: 1 } 99.087811%, 100% { opacity: 0 } }
+    @keyframes terminator-7 { 0% { opacity: 0 } 90.049803% { opacity: 1 } 99.040629%, 100% { opacity: 0 } }
+    @keyframes terminator-8 { 0% { opacity: 0 } 90.186107% { opacity: 1 } 98.993447%, 100% { opacity: 0 } }
+    @keyframes terminator-9 { 0% { opacity: 0 } 90.322412% { opacity: 1 } 98.946265%, 100% { opacity: 0 } }
+    @keyframes terminator-10 { 0% { opacity: 0 } 90.458716% { opacity: 1 } 98.899083%, 100% { opacity: 0 } }
   </style>
   <defs>
     <path id="g0" d="M 22.22 -8.1 C 22.22 -6.17 22.39 -4.7 22.73 -3.7 C 23.07 -2.7 23.77 -2.04 24.81 -1.7 C 25.85 -1.37 27.43 -1.2 29.57 -1.2 C 29.76 -1.2 29.85 -1 29.85 -0.6 C 29.85 -0.2 29.76 0 29.57 0 C 27.84 0 25.93 -0.04 23.84 -0.1 C 21.75 -0.17 19.44 -0.2 16.92 -0.2 C 14.52 -0.2 12.25 -0.17 10.11 -0.1 C 7.97 -0.04 6.02 0 4.28 0 C 4.14 0 4.07 -0.2 4.07 -0.6 C 4.07 -1 4.15 -1.2 4.32 -1.2 C 6.41 -1.2 8 -1.37 9.07 -1.7 C 10.15 -2.04 10.88 -2.7 11.25 -3.7 C 11.63 -4.7 11.82 -6.17 11.82 -8.1 L 11.82 -54.4 C 11.82 -56.33 11.64 -57.79 11.27 -58.75 C 10.91 -59.71 10.18 -60.38 9.1 -60.75 C 8.01 -61.12 6.4 -61.3 4.28 -61.3 C 4.14 -61.3 4.07 -61.5 4.07 -61.9 C 4.07 -62.3 4.14 -62.5 4.28 -62.5 C 6.02 -62.5 7.97 -62.45 10.11 -62.35 C 12.25 -62.25 14.52 -62.2 16.92 -62.2 C 19.44 -62.2 21.77 -62.25 23.89 -62.35 C 26.02 -62.45 27.91 -62.5 29.57 -62.5 C 29.76 -62.5 29.85 -62.3 29.85 -61.9 C 29.85 -61.5 29.76 -61.3 29.57 -61.3 C 27.48 -61.3 25.91 -61.1 24.86 -60.7 C 23.82 -60.3 23.11 -59.6 22.75 -58.6 C 22.4 -57.6 22.22 -56.13 22.22 -54.2 Z M 22.22 -8.1 "/>
@@ -108,60 +320,60 @@
     <path id="g91" d="M 5 0 C 4.67 0 4.38 -0.12 4.15 -0.35 C 3.92 -0.58 3.8 -0.87 3.8 -1.2 L 3.8 -68.8 C 3.8 -69.13 3.92 -69.42 4.15 -69.65 C 4.38 -69.88 4.67 -70 5 -70 L 16.7 -70 C 17.04 -70 17.32 -69.88 17.55 -69.65 C 17.79 -69.42 17.9 -69.13 17.9 -68.8 L 17.9 -35.7 C 17.9 -35.43 17.96 -35.29 18.1 -35.25 C 18.23 -35.21 18.37 -35.3 18.5 -35.5 L 27.2 -50.6 C 27.46 -51.13 27.96 -51.4 28.7 -51.4 L 40.7 -51.4 C 41.17 -51.4 41.48 -51.27 41.65 -51 C 41.82 -50.73 41.77 -50.4 41.5 -50 L 30.7 -33.2 C 30.57 -32.93 30.54 -32.7 30.6 -32.5 L 42.8 -1.4 C 42.87 -1.27 42.9 -1.1 42.9 -0.9 C 42.9 -0.3 42.54 0 41.8 0 L 29.7 0 C 29.04 0 28.6 -0.33 28.4 -1 L 22 -20.8 C 21.93 -21 21.83 -21.12 21.7 -21.15 C 21.57 -21.18 21.46 -21.1 21.4 -20.9 L 18.1 -15.7 C 17.96 -15.43 17.9 -15.23 17.9 -15.1 L 17.9 -1.2 C 17.9 -0.87 17.79 -0.58 17.55 -0.35 C 17.32 -0.12 17.04 0 16.7 0 Z M 5 0 "/>
     <path id="g92" d="M 11.2 0.4 C 8.93 0.4 7.05 -0.35 5.55 -1.85 C 4.05 -3.35 3.3 -5.23 3.3 -7.5 C 3.3 -9.83 4.04 -11.73 5.5 -13.2 C 6.96 -14.67 8.87 -15.4 11.2 -15.4 C 13.54 -15.4 15.43 -14.67 16.9 -13.2 C 18.37 -11.73 19.1 -9.83 19.1 -7.5 C 19.1 -5.23 18.35 -3.35 16.85 -1.85 C 15.35 -0.35 13.46 0.4 11.2 0.4 Z M 11.2 0.4 "/>
   </defs>
-  <g id="potter" class="slide" opacity="1" style="--start:0s">
+  <g id="potter" class="slide" opacity="1" style="--cue:potter">
     <g class="line" aria-label="It is not our abilities" transform="translate(68.78 34) scale(0.31)">
-      <use xlink:href="#g0" x="-4.00" y="0.00"/><use xlink:href="#g1" x="30.00" y="0.00"/><use xlink:href="#g2" x="87.00" y="0.00"/><use xlink:href="#g3" x="113.50" y="0.00"/><use xlink:href="#g4" x="170.61" y="0.00"/><use xlink:href="#g5" x="223.02" y="0.00"/><use xlink:href="#g1" x="271.72" y="0.00"/><use xlink:href="#g5" x="328.72" y="0.00"/><use xlink:href="#g6" x="377.42" y="0.00"/><use xlink:href="#g7" x="427.72" y="0.00"/><use xlink:href="#g8" x="488.72" y="0.00"/><use xlink:href="#g9" x="530.81" y="0.00"/><use xlink:href="#g2" x="582.31" y="0.00"/><use xlink:href="#g10" x="608.81" y="0.00"/><use xlink:href="#g2" x="635.41" y="0.00"/><use xlink:href="#g1" x="661.91" y="0.00"/><use xlink:href="#g2" x="695.50" y="0.00"/><use xlink:href="#g11" x="722.00" y="0.00"/><use xlink:href="#g3" x="763.59" y="0.00"/>
+      <use style="--cue:potter-0" xlink:href="#g0" x="-4.00" y="0.00"/><use style="--cue:potter-1" xlink:href="#g1" x="30.00" y="0.00"/><use style="--cue:potter-2" xlink:href="#g2" x="87.00" y="0.00"/><use style="--cue:potter-3" xlink:href="#g3" x="113.50" y="0.00"/><use style="--cue:potter-4" xlink:href="#g4" x="170.61" y="0.00"/><use style="--cue:potter-5" xlink:href="#g5" x="223.02" y="0.00"/><use style="--cue:potter-6" xlink:href="#g1" x="271.72" y="0.00"/><use style="--cue:potter-7" xlink:href="#g5" x="328.72" y="0.00"/><use style="--cue:potter-8" xlink:href="#g6" x="377.42" y="0.00"/><use style="--cue:potter-9" xlink:href="#g7" x="427.72" y="0.00"/><use style="--cue:potter-10" xlink:href="#g8" x="488.72" y="0.00"/><use style="--cue:potter-11" xlink:href="#g9" x="530.81" y="0.00"/><use style="--cue:potter-12" xlink:href="#g2" x="582.31" y="0.00"/><use style="--cue:potter-13" xlink:href="#g10" x="608.81" y="0.00"/><use style="--cue:potter-14" xlink:href="#g2" x="635.41" y="0.00"/><use style="--cue:potter-15" xlink:href="#g1" x="661.91" y="0.00"/><use style="--cue:potter-16" xlink:href="#g2" x="695.50" y="0.00"/><use style="--cue:potter-17" xlink:href="#g11" x="722.00" y="0.00"/><use style="--cue:potter-18" xlink:href="#g3" x="763.59" y="0.00"/>
     </g>
     <g class="line" aria-label="that show what we truly are," transform="translate(19.95 67) scale(0.31)">
-      <use xlink:href="#g1" x="-2.00" y="0.00"/><use xlink:href="#g12" x="31.59" y="0.00"/><use xlink:href="#g8" x="82.30" y="0.00"/><use xlink:href="#g1" x="124.39" y="0.00"/><use xlink:href="#g3" x="181.39" y="0.00"/><use xlink:href="#g12" x="215.09" y="0.00"/><use xlink:href="#g5" x="265.80" y="0.00"/><use xlink:href="#g13" x="314.50" y="0.00"/><use xlink:href="#g13" x="406.20" y="0.00"/><use xlink:href="#g12" x="474.50" y="0.00"/><use xlink:href="#g8" x="525.20" y="0.00"/><use xlink:href="#g1" x="567.30" y="0.00"/><use xlink:href="#g13" x="624.30" y="0.00"/><use xlink:href="#g11" x="692.59" y="0.00"/><use xlink:href="#g1" x="757.59" y="0.00"/><use xlink:href="#g7" x="791.19" y="0.00"/><use xlink:href="#g6" x="828.78" y="0.00"/><use xlink:href="#g10" x="879.08" y="0.00"/><use xlink:href="#g14" x="905.67" y="0.00"/><use xlink:href="#g8" x="971.88" y="0.00"/><use xlink:href="#g7" x="1013.97" y="0.00"/><use xlink:href="#g11" x="1050.36" y="0.00"/><use xlink:href="#g15" x="1091.95" y="0.00"/>
+      <use style="--cue:potter-19" xlink:href="#g1" x="-2.00" y="0.00"/><use style="--cue:potter-20" xlink:href="#g12" x="31.59" y="0.00"/><use style="--cue:potter-21" xlink:href="#g8" x="82.30" y="0.00"/><use style="--cue:potter-22" xlink:href="#g1" x="124.39" y="0.00"/><use style="--cue:potter-23" xlink:href="#g3" x="181.39" y="0.00"/><use style="--cue:potter-24" xlink:href="#g12" x="215.09" y="0.00"/><use style="--cue:potter-25" xlink:href="#g5" x="265.80" y="0.00"/><use style="--cue:potter-26" xlink:href="#g13" x="314.50" y="0.00"/><use style="--cue:potter-27" xlink:href="#g13" x="406.20" y="0.00"/><use style="--cue:potter-28" xlink:href="#g12" x="474.50" y="0.00"/><use style="--cue:potter-29" xlink:href="#g8" x="525.20" y="0.00"/><use style="--cue:potter-30" xlink:href="#g1" x="567.30" y="0.00"/><use style="--cue:potter-31" xlink:href="#g13" x="624.30" y="0.00"/><use style="--cue:potter-32" xlink:href="#g11" x="692.59" y="0.00"/><use style="--cue:potter-33" xlink:href="#g1" x="757.59" y="0.00"/><use style="--cue:potter-34" xlink:href="#g7" x="791.19" y="0.00"/><use style="--cue:potter-35" xlink:href="#g6" x="828.78" y="0.00"/><use style="--cue:potter-36" xlink:href="#g10" x="879.08" y="0.00"/><use style="--cue:potter-37" xlink:href="#g14" x="905.67" y="0.00"/><use style="--cue:potter-38" xlink:href="#g8" x="971.88" y="0.00"/><use style="--cue:potter-39" xlink:href="#g7" x="1013.97" y="0.00"/><use style="--cue:potter-40" xlink:href="#g11" x="1050.36" y="0.00"/><use style="--cue:potter-41" xlink:href="#g15" x="1091.95" y="0.00"/>
     </g>
     <g class="line" aria-label="it is our choices." transform="translate(93.47 104) scale(0.35)">
-      <use xlink:href="#g16" x="-2.00" y="0.00"/><use xlink:href="#g17" x="22.70" y="0.00"/><use xlink:href="#g16" x="76.11" y="0.00"/><use xlink:href="#g18" x="100.81" y="0.00"/><use xlink:href="#g19" x="155.62" y="0.00"/><use xlink:href="#g20" x="196.22" y="0.00"/><use xlink:href="#g21" x="243.62" y="0.00"/><use xlink:href="#g22" x="302.33" y="0.00"/><use xlink:href="#g23" x="337.03" y="0.00"/><use xlink:href="#g19" x="382.92" y="0.00"/><use xlink:href="#g16" x="423.52" y="0.00"/><use xlink:href="#g22" x="448.22" y="0.00"/><use xlink:href="#g24" x="482.92" y="0.00"/><use xlink:href="#g18" x="518.42" y="0.00"/><use xlink:href="#g25" x="549.83" y="0.00"/>
+      <use style="--cue:potter-42" xlink:href="#g16" x="-2.00" y="0.00"/><use style="--cue:potter-43" xlink:href="#g17" x="22.70" y="0.00"/><use style="--cue:potter-44" xlink:href="#g16" x="76.11" y="0.00"/><use style="--cue:potter-45" xlink:href="#g18" x="100.81" y="0.00"/><use style="--cue:potter-46" xlink:href="#g19" x="155.62" y="0.00"/><use style="--cue:potter-47" xlink:href="#g20" x="196.22" y="0.00"/><use style="--cue:potter-48" xlink:href="#g21" x="243.62" y="0.00"/><use style="--cue:potter-49" xlink:href="#g22" x="302.33" y="0.00"/><use style="--cue:potter-50" xlink:href="#g23" x="337.03" y="0.00"/><use style="--cue:potter-51" xlink:href="#g19" x="382.92" y="0.00"/><use style="--cue:potter-52" xlink:href="#g16" x="423.52" y="0.00"/><use style="--cue:potter-53" xlink:href="#g22" x="448.22" y="0.00"/><use style="--cue:potter-54" xlink:href="#g24" x="482.92" y="0.00"/><use style="--cue:potter-55" xlink:href="#g18" x="518.42" y="0.00"/><use style="--cue:potter-56" xlink:href="#g25" x="549.83" y="0.00"/>
     </g>
     <text class="credit" text-anchor="middle" x="192" y="137">Harry Potter and the Chamber of Secrets</text>
   </g>
-  <g id="casablanca" class="slide" opacity="0" style="--start:8s">
+  <g id="casablanca" class="slide" opacity="0" style="--cue:casablanca">
     <g class="line" aria-label="Here's looking at you, kid." transform="translate(17.20 99) scale(0.38)">
-      <use xlink:href="#g26" x="0.00" y="0.00"/><use xlink:href="#g24" x="67.41" y="0.00"/><use xlink:href="#g21" x="102.91" y="0.00"/><use xlink:href="#g24" x="136.41" y="0.00"/><use xlink:href="#g27" x="171.91" y="0.00"/><use xlink:href="#g18" x="183.31" y="0.00"/><use xlink:href="#g28" x="238.12" y="0.00"/><use xlink:href="#g19" x="262.62" y="0.00"/><use xlink:href="#g19" x="303.22" y="0.00"/><use xlink:href="#g29" x="343.81" y="0.00"/><use xlink:href="#g16" x="385.11" y="0.00"/><use xlink:href="#g30" x="409.81" y="0.00"/><use xlink:href="#g31" x="456.52" y="0.00"/><use xlink:href="#g32" x="518.52" y="0.00"/><use xlink:href="#g17" x="562.72" y="0.00"/><use xlink:href="#g33" x="616.12" y="0.00"/><use xlink:href="#g19" x="661.22" y="0.00"/><use xlink:href="#g20" x="701.81" y="0.00"/><use xlink:href="#g34" x="749.22" y="0.00"/><use xlink:href="#g29" x="795.83" y="0.00"/><use xlink:href="#g16" x="837.12" y="0.00"/><use xlink:href="#g35" x="861.83" y="0.00"/><use xlink:href="#g25" x="906.73" y="0.00"/>
+      <use style="--cue:casablanca-0" xlink:href="#g26" x="0.00" y="0.00"/><use style="--cue:casablanca-1" xlink:href="#g24" x="67.41" y="0.00"/><use style="--cue:casablanca-2" xlink:href="#g21" x="102.91" y="0.00"/><use style="--cue:casablanca-3" xlink:href="#g24" x="136.41" y="0.00"/><use style="--cue:casablanca-4" xlink:href="#g27" x="171.91" y="0.00"/><use style="--cue:casablanca-5" xlink:href="#g18" x="183.31" y="0.00"/><use style="--cue:casablanca-6" xlink:href="#g28" x="238.12" y="0.00"/><use style="--cue:casablanca-7" xlink:href="#g19" x="262.62" y="0.00"/><use style="--cue:casablanca-8" xlink:href="#g19" x="303.22" y="0.00"/><use style="--cue:casablanca-9" xlink:href="#g29" x="343.81" y="0.00"/><use style="--cue:casablanca-10" xlink:href="#g16" x="385.11" y="0.00"/><use style="--cue:casablanca-11" xlink:href="#g30" x="409.81" y="0.00"/><use style="--cue:casablanca-12" xlink:href="#g31" x="456.52" y="0.00"/><use style="--cue:casablanca-13" xlink:href="#g32" x="518.52" y="0.00"/><use style="--cue:casablanca-14" xlink:href="#g17" x="562.72" y="0.00"/><use style="--cue:casablanca-15" xlink:href="#g33" x="616.12" y="0.00"/><use style="--cue:casablanca-16" xlink:href="#g19" x="661.22" y="0.00"/><use style="--cue:casablanca-17" xlink:href="#g20" x="701.81" y="0.00"/><use style="--cue:casablanca-18" xlink:href="#g34" x="749.22" y="0.00"/><use style="--cue:casablanca-19" xlink:href="#g29" x="795.83" y="0.00"/><use style="--cue:casablanca-20" xlink:href="#g16" x="837.12" y="0.00"/><use style="--cue:casablanca-21" xlink:href="#g35" x="861.83" y="0.00"/><use style="--cue:casablanca-22" xlink:href="#g25" x="906.73" y="0.00"/>
     </g>
     <text class="credit" text-anchor="middle" x="192" y="137">Casablanca</text>
   </g>
-  <g id="forrest" class="slide" opacity="0" style="--start:16s">
+  <g id="forrest" class="slide" opacity="0" style="--cue:forrest">
     <g class="line" aria-label="Life is like a box of" transform="translate(48.02 40) scale(0.23)">
-      <use xlink:href="#g36" x="-3.00" y="0.00"/><use xlink:href="#g37" x="56.97" y="0.00"/><use xlink:href="#g38" x="116.94" y="0.00"/><use xlink:href="#g39" x="176.91" y="0.00"/><use xlink:href="#g37" x="296.84" y="0.00"/><use xlink:href="#g40" x="356.81" y="0.00"/><use xlink:href="#g41" x="476.75" y="0.00"/><use xlink:href="#g37" x="536.72" y="0.00"/><use xlink:href="#g42" x="596.69" y="0.00"/><use xlink:href="#g39" x="656.66" y="0.00"/><use xlink:href="#g43" x="776.59" y="0.00"/><use xlink:href="#g44" x="896.53" y="0.00"/><use xlink:href="#g45" x="956.50" y="0.00"/><use xlink:href="#g46" x="1016.47" y="0.00"/><use xlink:href="#g45" x="1136.41" y="0.00"/><use xlink:href="#g38" x="1196.38" y="0.00"/>
+      <use style="--cue:forrest-0" xlink:href="#g36" x="-3.00" y="0.00"/><use style="--cue:forrest-1" xlink:href="#g37" x="56.97" y="0.00"/><use style="--cue:forrest-2" xlink:href="#g38" x="116.94" y="0.00"/><use style="--cue:forrest-3" xlink:href="#g39" x="176.91" y="0.00"/><use style="--cue:forrest-4" xlink:href="#g37" x="296.84" y="0.00"/><use style="--cue:forrest-5" xlink:href="#g40" x="356.81" y="0.00"/><use style="--cue:forrest-6" xlink:href="#g41" x="476.75" y="0.00"/><use style="--cue:forrest-7" xlink:href="#g37" x="536.72" y="0.00"/><use style="--cue:forrest-8" xlink:href="#g42" x="596.69" y="0.00"/><use style="--cue:forrest-9" xlink:href="#g39" x="656.66" y="0.00"/><use style="--cue:forrest-10" xlink:href="#g43" x="776.59" y="0.00"/><use style="--cue:forrest-11" xlink:href="#g44" x="896.53" y="0.00"/><use style="--cue:forrest-12" xlink:href="#g45" x="956.50" y="0.00"/><use style="--cue:forrest-13" xlink:href="#g46" x="1016.47" y="0.00"/><use style="--cue:forrest-14" xlink:href="#g45" x="1136.41" y="0.00"/><use style="--cue:forrest-15" xlink:href="#g38" x="1196.38" y="0.00"/>
     </g>
     <g class="line" aria-label="chocolates, you never know" transform="translate(13.18 70) scale(0.23)">
-      <use xlink:href="#g47" x="-6.00" y="0.00"/><use xlink:href="#g48" x="53.97" y="0.00"/><use xlink:href="#g45" x="113.94" y="0.00"/><use xlink:href="#g47" x="173.91" y="0.00"/><use xlink:href="#g45" x="233.88" y="0.00"/><use xlink:href="#g41" x="293.84" y="0.00"/><use xlink:href="#g43" x="353.81" y="0.00"/><use xlink:href="#g49" x="413.78" y="0.00"/><use xlink:href="#g39" x="473.75" y="0.00"/><use xlink:href="#g40" x="533.72" y="0.00"/><use xlink:href="#g50" x="593.69" y="0.00"/><use xlink:href="#g51" x="713.62" y="0.00"/><use xlink:href="#g45" x="773.59" y="0.00"/><use xlink:href="#g52" x="833.56" y="0.00"/><use xlink:href="#g53" x="953.50" y="0.00"/><use xlink:href="#g39" x="1013.47" y="0.00"/><use xlink:href="#g54" x="1073.44" y="0.00"/><use xlink:href="#g39" x="1133.41" y="0.00"/><use xlink:href="#g55" x="1193.38" y="0.00"/><use xlink:href="#g42" x="1313.31" y="0.00"/><use xlink:href="#g53" x="1373.28" y="0.00"/><use xlink:href="#g45" x="1433.25" y="0.00"/><use xlink:href="#g56" x="1493.22" y="0.00"/>
+      <use style="--cue:forrest-16" xlink:href="#g47" x="-6.00" y="0.00"/><use style="--cue:forrest-17" xlink:href="#g48" x="53.97" y="0.00"/><use style="--cue:forrest-18" xlink:href="#g45" x="113.94" y="0.00"/><use style="--cue:forrest-19" xlink:href="#g47" x="173.91" y="0.00"/><use style="--cue:forrest-20" xlink:href="#g45" x="233.88" y="0.00"/><use style="--cue:forrest-21" xlink:href="#g41" x="293.84" y="0.00"/><use style="--cue:forrest-22" xlink:href="#g43" x="353.81" y="0.00"/><use style="--cue:forrest-23" xlink:href="#g49" x="413.78" y="0.00"/><use style="--cue:forrest-24" xlink:href="#g39" x="473.75" y="0.00"/><use style="--cue:forrest-25" xlink:href="#g40" x="533.72" y="0.00"/><use style="--cue:forrest-26" xlink:href="#g50" x="593.69" y="0.00"/><use style="--cue:forrest-27" xlink:href="#g51" x="713.62" y="0.00"/><use style="--cue:forrest-28" xlink:href="#g45" x="773.59" y="0.00"/><use style="--cue:forrest-29" xlink:href="#g52" x="833.56" y="0.00"/><use style="--cue:forrest-30" xlink:href="#g53" x="953.50" y="0.00"/><use style="--cue:forrest-31" xlink:href="#g39" x="1013.47" y="0.00"/><use style="--cue:forrest-32" xlink:href="#g54" x="1073.44" y="0.00"/><use style="--cue:forrest-33" xlink:href="#g39" x="1133.41" y="0.00"/><use style="--cue:forrest-34" xlink:href="#g55" x="1193.38" y="0.00"/><use style="--cue:forrest-35" xlink:href="#g42" x="1313.31" y="0.00"/><use style="--cue:forrest-36" xlink:href="#g53" x="1373.28" y="0.00"/><use style="--cue:forrest-37" xlink:href="#g45" x="1433.25" y="0.00"/><use style="--cue:forrest-38" xlink:href="#g56" x="1493.22" y="0.00"/>
     </g>
     <g class="line" aria-label="what you're gonna get." transform="translate(42.73 100) scale(0.23)">
-      <use xlink:href="#g56" x="1.00" y="0.00"/><use xlink:href="#g48" x="60.97" y="0.00"/><use xlink:href="#g43" x="120.94" y="0.00"/><use xlink:href="#g49" x="180.91" y="0.00"/><use xlink:href="#g51" x="300.84" y="0.00"/><use xlink:href="#g45" x="360.81" y="0.00"/><use xlink:href="#g52" x="420.78" y="0.00"/><use xlink:href="#g57" x="480.75" y="0.00"/><use xlink:href="#g55" x="540.72" y="0.00"/><use xlink:href="#g39" x="600.69" y="0.00"/><use xlink:href="#g58" x="720.62" y="0.00"/><use xlink:href="#g45" x="780.59" y="0.00"/><use xlink:href="#g53" x="840.56" y="0.00"/><use xlink:href="#g53" x="900.53" y="0.00"/><use xlink:href="#g43" x="960.50" y="0.00"/><use xlink:href="#g58" x="1080.44" y="0.00"/><use xlink:href="#g39" x="1140.41" y="0.00"/><use xlink:href="#g49" x="1200.38" y="0.00"/><use xlink:href="#g59" x="1260.34" y="0.00"/>
+      <use style="--cue:forrest-39" xlink:href="#g56" x="1.00" y="0.00"/><use style="--cue:forrest-40" xlink:href="#g48" x="60.97" y="0.00"/><use style="--cue:forrest-41" xlink:href="#g43" x="120.94" y="0.00"/><use style="--cue:forrest-42" xlink:href="#g49" x="180.91" y="0.00"/><use style="--cue:forrest-43" xlink:href="#g51" x="300.84" y="0.00"/><use style="--cue:forrest-44" xlink:href="#g45" x="360.81" y="0.00"/><use style="--cue:forrest-45" xlink:href="#g52" x="420.78" y="0.00"/><use style="--cue:forrest-46" xlink:href="#g57" x="480.75" y="0.00"/><use style="--cue:forrest-47" xlink:href="#g55" x="540.72" y="0.00"/><use style="--cue:forrest-48" xlink:href="#g39" x="600.69" y="0.00"/><use style="--cue:forrest-49" xlink:href="#g58" x="720.62" y="0.00"/><use style="--cue:forrest-50" xlink:href="#g45" x="780.59" y="0.00"/><use style="--cue:forrest-51" xlink:href="#g53" x="840.56" y="0.00"/><use style="--cue:forrest-52" xlink:href="#g53" x="900.53" y="0.00"/><use style="--cue:forrest-53" xlink:href="#g43" x="960.50" y="0.00"/><use style="--cue:forrest-54" xlink:href="#g58" x="1080.44" y="0.00"/><use style="--cue:forrest-55" xlink:href="#g39" x="1140.41" y="0.00"/><use style="--cue:forrest-56" xlink:href="#g49" x="1200.38" y="0.00"/><use style="--cue:forrest-57" xlink:href="#g59" x="1260.34" y="0.00"/>
     </g>
     <text class="credit" text-anchor="middle" x="192" y="137">Forrest Gump</text>
   </g>
-  <g id="starwars" class="slide" opacity="0" style="--start:24s">
+  <g id="starwars" class="slide" opacity="0" style="--cue:starwars">
     <g class="line" aria-label="May the Force be with you." transform="translate(11.24 100) scale(0.39)">
-      <use xlink:href="#g60" x="-5.00" y="0.00"/><use xlink:href="#g61" x="48.80" y="0.00"/><use xlink:href="#g62" x="91.11" y="0.00"/><use xlink:href="#g63" x="151.41" y="0.00"/><use xlink:href="#g64" x="179.61" y="0.00"/><use xlink:href="#g65" x="223.52" y="0.00"/><use xlink:href="#g66" x="286.11" y="0.00"/><use xlink:href="#g67" x="324.52" y="0.00"/><use xlink:href="#g68" x="367.72" y="0.00"/><use xlink:href="#g69" x="398.42" y="0.00"/><use xlink:href="#g65" x="440.62" y="0.00"/><use xlink:href="#g70" x="503.22" y="0.00"/><use xlink:href="#g65" x="546.92" y="0.00"/><use xlink:href="#g71" x="609.52" y="0.00"/><use xlink:href="#g72" x="668.72" y="0.00"/><use xlink:href="#g63" x="690.22" y="0.00"/><use xlink:href="#g64" x="718.42" y="0.00"/><use xlink:href="#g62" x="782.33" y="0.00"/><use xlink:href="#g67" x="821.33" y="0.00"/><use xlink:href="#g73" x="864.53" y="0.00"/><use xlink:href="#g74" x="908.33" y="0.00"/>
+      <use style="--cue:starwars-0" xlink:href="#g60" x="-5.00" y="0.00"/><use style="--cue:starwars-1" xlink:href="#g61" x="48.80" y="0.00"/><use style="--cue:starwars-2" xlink:href="#g62" x="91.11" y="0.00"/><use style="--cue:starwars-3" xlink:href="#g63" x="151.41" y="0.00"/><use style="--cue:starwars-4" xlink:href="#g64" x="179.61" y="0.00"/><use style="--cue:starwars-5" xlink:href="#g65" x="223.52" y="0.00"/><use style="--cue:starwars-6" xlink:href="#g66" x="286.11" y="0.00"/><use style="--cue:starwars-7" xlink:href="#g67" x="324.52" y="0.00"/><use style="--cue:starwars-8" xlink:href="#g68" x="367.72" y="0.00"/><use style="--cue:starwars-9" xlink:href="#g69" x="398.42" y="0.00"/><use style="--cue:starwars-10" xlink:href="#g65" x="440.62" y="0.00"/><use style="--cue:starwars-11" xlink:href="#g70" x="503.22" y="0.00"/><use style="--cue:starwars-12" xlink:href="#g65" x="546.92" y="0.00"/><use style="--cue:starwars-13" xlink:href="#g71" x="609.52" y="0.00"/><use style="--cue:starwars-14" xlink:href="#g72" x="668.72" y="0.00"/><use style="--cue:starwars-15" xlink:href="#g63" x="690.22" y="0.00"/><use style="--cue:starwars-16" xlink:href="#g64" x="718.42" y="0.00"/><use style="--cue:starwars-17" xlink:href="#g62" x="782.33" y="0.00"/><use style="--cue:starwars-18" xlink:href="#g67" x="821.33" y="0.00"/><use style="--cue:starwars-19" xlink:href="#g73" x="864.53" y="0.00"/><use style="--cue:starwars-20" xlink:href="#g74" x="908.33" y="0.00"/>
     </g>
     <text class="credit" text-anchor="middle" x="192" y="137">Star Wars: A New Hope</text>
   </g>
-  <g id="oz" class="slide" opacity="0" style="--start:32s">
+  <g id="oz" class="slide" opacity="0" style="--cue:oz">
     <g class="line" aria-label="There's no place" transform="translate(68.80 57) scale(0.4)">
-      <use xlink:href="#g75" x="-3.00" y="0.00"/><use xlink:href="#g11" x="101.50" y="0.00"/><use xlink:href="#g7" x="143.09" y="0.00"/><use xlink:href="#g11" x="179.48" y="0.00"/><use xlink:href="#g76" x="221.08" y="0.00"/><use xlink:href="#g3" x="233.58" y="0.00"/><use xlink:href="#g4" x="290.69" y="0.00"/><use xlink:href="#g5" x="343.09" y="0.00"/><use xlink:href="#g77" x="415.20" y="0.00"/><use xlink:href="#g10" x="466.50" y="0.00"/><use xlink:href="#g8" x="493.09" y="0.00"/><use xlink:href="#g78" x="535.19" y="0.00"/><use xlink:href="#g11" x="576.89" y="0.00"/>
+      <use style="--cue:oz-0" xlink:href="#g75" x="-3.00" y="0.00"/><use style="--cue:oz-1" xlink:href="#g11" x="101.50" y="0.00"/><use style="--cue:oz-2" xlink:href="#g7" x="143.09" y="0.00"/><use style="--cue:oz-3" xlink:href="#g11" x="179.48" y="0.00"/><use style="--cue:oz-4" xlink:href="#g76" x="221.08" y="0.00"/><use style="--cue:oz-5" xlink:href="#g3" x="233.58" y="0.00"/><use style="--cue:oz-6" xlink:href="#g4" x="290.69" y="0.00"/><use style="--cue:oz-7" xlink:href="#g5" x="343.09" y="0.00"/><use style="--cue:oz-8" xlink:href="#g77" x="415.20" y="0.00"/><use style="--cue:oz-9" xlink:href="#g10" x="466.50" y="0.00"/><use style="--cue:oz-10" xlink:href="#g8" x="493.09" y="0.00"/><use style="--cue:oz-11" xlink:href="#g78" x="535.19" y="0.00"/><use style="--cue:oz-12" xlink:href="#g11" x="576.89" y="0.00"/>
     </g>
     <g class="line" aria-label="like home." transform="translate(113.25 100) scale(0.45)">
-      <use xlink:href="#g28" x="-4.00" y="0.00"/><use xlink:href="#g16" x="20.50" y="0.00"/><use xlink:href="#g29" x="45.20" y="0.00"/><use xlink:href="#g24" x="86.50" y="0.00"/><use xlink:href="#g23" x="145.41" y="0.00"/><use xlink:href="#g19" x="191.30" y="0.00"/><use xlink:href="#g79" x="231.89" y="0.00"/><use xlink:href="#g24" x="300.78" y="0.00"/><use xlink:href="#g25" x="336.28" y="0.00"/>
+      <use style="--cue:oz-13" xlink:href="#g28" x="-4.00" y="0.00"/><use style="--cue:oz-14" xlink:href="#g16" x="20.50" y="0.00"/><use style="--cue:oz-15" xlink:href="#g29" x="45.20" y="0.00"/><use style="--cue:oz-16" xlink:href="#g24" x="86.50" y="0.00"/><use style="--cue:oz-17" xlink:href="#g23" x="145.41" y="0.00"/><use style="--cue:oz-18" xlink:href="#g19" x="191.30" y="0.00"/><use style="--cue:oz-19" xlink:href="#g79" x="231.89" y="0.00"/><use style="--cue:oz-20" xlink:href="#g24" x="300.78" y="0.00"/><use style="--cue:oz-21" xlink:href="#g25" x="336.28" y="0.00"/>
     </g>
     <text class="credit" text-anchor="middle" x="192" y="137">The Wizard of Oz</text>
   </g>
-  <g id="et" class="slide" opacity="0" style="--start:40s">
+  <g id="et" class="slide" opacity="0" style="--cue:et">
     <g class="line" aria-label="E.T. phone home." transform="translate(28.55 100) scale(0.35)">
-      <use xlink:href="#g80" x="-3.00" y="0.00"/><use xlink:href="#g59" x="56.97" y="0.00"/><use xlink:href="#g81" x="116.94" y="0.00"/><use xlink:href="#g59" x="176.91" y="0.00"/><use xlink:href="#g82" x="296.84" y="0.00"/><use xlink:href="#g48" x="356.81" y="0.00"/><use xlink:href="#g45" x="416.78" y="0.00"/><use xlink:href="#g53" x="476.75" y="0.00"/><use xlink:href="#g39" x="536.72" y="0.00"/><use xlink:href="#g48" x="656.66" y="0.00"/><use xlink:href="#g45" x="716.62" y="0.00"/><use xlink:href="#g83" x="776.59" y="0.00"/><use xlink:href="#g39" x="836.56" y="0.00"/><use xlink:href="#g59" x="896.53" y="0.00"/>
+      <use style="--cue:et-0" xlink:href="#g80" x="-3.00" y="0.00"/><use style="--cue:et-1" xlink:href="#g59" x="56.97" y="0.00"/><use style="--cue:et-2" xlink:href="#g81" x="116.94" y="0.00"/><use style="--cue:et-3" xlink:href="#g59" x="176.91" y="0.00"/><use style="--cue:et-4" xlink:href="#g82" x="296.84" y="0.00"/><use style="--cue:et-5" xlink:href="#g48" x="356.81" y="0.00"/><use style="--cue:et-6" xlink:href="#g45" x="416.78" y="0.00"/><use style="--cue:et-7" xlink:href="#g53" x="476.75" y="0.00"/><use style="--cue:et-8" xlink:href="#g39" x="536.72" y="0.00"/><use style="--cue:et-9" xlink:href="#g48" x="656.66" y="0.00"/><use style="--cue:et-10" xlink:href="#g45" x="716.62" y="0.00"/><use style="--cue:et-11" xlink:href="#g83" x="776.59" y="0.00"/><use style="--cue:et-12" xlink:href="#g39" x="836.56" y="0.00"/><use style="--cue:et-13" xlink:href="#g59" x="896.53" y="0.00"/>
     </g>
     <text class="credit" text-anchor="middle" x="192" y="137">E.T. the Extra-Terrestrial</text>
   </g>
-  <g id="terminator" class="slide" opacity="0" style="--start:48s">
+  <g id="terminator" class="slide" opacity="0" style="--cue:terminator">
     <g class="line" aria-label="I'll be back." transform="translate(46.56 104) scale(0.72)">
-      <use xlink:href="#g84" x="-4.00" y="0.00"/><use xlink:href="#g85" x="19.00" y="0.00"/><use xlink:href="#g86" x="36.00" y="0.00"/><use xlink:href="#g86" x="56.91" y="0.00"/><use xlink:href="#g87" x="97.81" y="0.00"/><use xlink:href="#g88" x="142.31" y="0.00"/><use xlink:href="#g87" x="205.91" y="0.00"/><use xlink:href="#g89" x="250.41" y="0.00"/><use xlink:href="#g90" x="295.00" y="0.00"/><use xlink:href="#g91" x="338.41" y="0.00"/><use xlink:href="#g92" x="383.31" y="0.00"/>
+      <use style="--cue:terminator-0" xlink:href="#g84" x="-4.00" y="0.00"/><use style="--cue:terminator-1" xlink:href="#g85" x="19.00" y="0.00"/><use style="--cue:terminator-2" xlink:href="#g86" x="36.00" y="0.00"/><use style="--cue:terminator-3" xlink:href="#g86" x="56.91" y="0.00"/><use style="--cue:terminator-4" xlink:href="#g87" x="97.81" y="0.00"/><use style="--cue:terminator-5" xlink:href="#g88" x="142.31" y="0.00"/><use style="--cue:terminator-6" xlink:href="#g87" x="205.91" y="0.00"/><use style="--cue:terminator-7" xlink:href="#g89" x="250.41" y="0.00"/><use style="--cue:terminator-8" xlink:href="#g90" x="295.00" y="0.00"/><use style="--cue:terminator-9" xlink:href="#g91" x="338.41" y="0.00"/><use style="--cue:terminator-10" xlink:href="#g92" x="383.31" y="0.00"/>
     </g>
     <text class="credit" text-anchor="middle" x="192" y="137">The Terminator</text>
   </g>

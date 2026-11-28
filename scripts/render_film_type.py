@@ -65,6 +65,10 @@ WIDE_STYLES = {
 SVG = "{http://www.w3.org/2000/svg}"
 HREF = "{http://www.w3.org/1999/xlink}href"
 NUMBER = re.compile(r"-?\d+\.\d+")
+TYPE_MS = 52
+HOLD_MS = 3220
+ERASE_MS = 18
+GAP_MS = 240
 
 
 def compact_number(match):
@@ -94,12 +98,9 @@ def shape_line(font_dir, outlines, width, face, size, baseline, text):
         if glyph:
             x = float(use.attrib["x"])
             y = float(use.attrib["y"]) - font_baseline
-            placements.append(f'<use xlink:href="#{glyph}" x="{x:.2f}" y="{y:.2f}"/>')
-    return (
-        f'    <g class="line" aria-label={quoteattr(text)} '
-        f'transform="translate({left:.2f} {baseline}) scale({size / 100:g})">\n      '
-        + "".join(placements) + "\n    </g>"
-    )
+            placements.append((glyph, x, y))
+    transform = f"translate({left:.2f} {baseline}) scale({size / 100:g})"
+    return text, transform, placements
 
 
 def wide_lines(key, text):
@@ -112,9 +113,17 @@ def wide_lines(key, text):
     return [(*style, part) for style, part in zip(WIDE_STYLES[key], parts, strict=True)]
 
 
+def visibility_rule(name, start, end, cycle):
+    # With step-end, an outline is either fully visible or fully hidden.
+    on = f"0% {{ opacity: 0 }} {100*start/cycle:.6f}%" if start else "0%"
+    return f"    @keyframes {name} {{ {on} {{ opacity: 1 }} {100*end/cycle:.6f}%, 100% {{ opacity: 0 }} }}"
+
+
 def render(font_dir, compact):
     outlines = {}
     slides = []
+    cues = []
+    start = 0
     transcript = []
     width, height, credit_y = (384, 153, 137) if compact else (520, 140, 121)
     for index, (key, film, lines) in enumerate(FILMS):
@@ -122,9 +131,25 @@ def render(font_dir, compact):
         transcript.append(f"{full_line} — {film}.")
         if not compact:
             lines = wide_lines(key, full_line)
-        slides.append(f'  <g id="{key}" class="slide" opacity="{int(index == 0)}" style="--start:{8*index}s">')
-        slides.extend(shape_line(font_dir, outlines, width, *line) for line in lines)
+        shaped = [shape_line(font_dir, outlines, width, *line) for line in lines]
+        # Count shaped outlines across line breaks, so ligatures stay together.
+        last = sum(len(placements) for _, _, placements in shaped) - 1
+        erase_start = start + last * TYPE_MS + HOLD_MS
+        end = erase_start + last * ERASE_MS
+        cues.append((key, start, end))
+        slides.append(f'  <g id="{key}" class="slide" opacity="{int(index == 0)}" style="--cue:{key}">')
+        rank = 0
+        for text, transform, placements in shaped:
+            slides.append(f'    <g class="line" aria-label={quoteattr(text)} transform="{transform}">')
+            uses = []
+            for glyph, x, y in placements:
+                cue = f"{key}-{rank}"
+                cues.append((cue, start + rank * TYPE_MS, erase_start + (last - rank) * ERASE_MS))
+                uses.append(f'<use style="--cue:{cue}" xlink:href="#{glyph}" x="{x:.2f}" y="{y:.2f}"/>')
+                rank += 1
+            slides.extend(["      " + "".join(uses), "    </g>"])
         slides.append(f'    <text class="credit" text-anchor="middle" x="{width//2}" y="{credit_y}">{escape(film)}</text>\n  </g>')
+        start = end + GAP_MS
     defs = [f'    <path id="{glyph}" d="{d}"/>' for d, glyph in outlines.items()]
     return "\n".join([
         '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
@@ -139,10 +164,10 @@ def render(font_dir, compact):
       .credit { fill: #c0b5c9 }
     }
     @media (prefers-reduced-motion: no-preference) {
-      .slide { animation: cut 56s step-end infinite; animation-delay: var(--start) }
-    }
-    @keyframes cut { 0% { opacity: 1 } 14.285714%, 100% { opacity: 0 } }
-  </style>''',
+'''.rstrip(),
+        f'      .slide, .line use {{ animation: var(--cue) {start}ms step-end infinite }}',
+        '    }',
+        *(visibility_rule(*cue, start) for cue in cues), '  </style>',
         "  <defs>", *defs, "  </defs>", *slides, "</svg>", "",
     ])
 
@@ -154,5 +179,5 @@ if __name__ == "__main__":
     args = parser.parse_args()
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for name in ("wide", "compact"):
-        output = args.output_dir / f"film-{name}.svg"
+        output = args.output_dir / f"film-typewriter-{name}.svg"
         output.write_text(render(args.fonts, compact=name == "compact"), encoding="utf-8")
