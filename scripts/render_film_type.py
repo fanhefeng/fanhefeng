@@ -19,35 +19,48 @@ FACES = {
     "bold": ("BarlowCondensed-Bold.ttf", ""),
 }
 
-# Each line sets its face, size, baseline and text. The title stays in a single style.
+# Compact line breaks define the canonical text. Each line sets its face, size and baseline.
 FILMS = [
-    ("potter", "Harry Potter and the Chamber of Secrets", 133, [
-        ("book", 31, 29, "It is not our abilities"),
-        ("book", 31, 62, "that show what we truly are,"),
-        ("italic", 35, 99, "it is our choices."),
+    ("potter", "Harry Potter and the Chamber of Secrets", [
+        ("book", 31, 34, "It is not our abilities"),
+        ("book", 31, 67, "that show what we truly are,"),
+        ("italic", 35, 104, "it is our choices."),
     ]),
-    ("casablanca", "Casablanca", 106, [
-        ("italic", 38, 72, "Here's looking at you, kid."),
+    ("casablanca", "Casablanca", [
+        ("italic", 38, 99, "Here's looking at you, kid."),
     ]),
-    ("forrest", "Forrest Gump", 126, [
-        ("typewriter", 23, 32, "Life is like a box of"),
-        ("typewriter", 23, 61, "chocolates, you never know"),
-        ("typewriter", 23, 90, "what you're gonna get."),
+    ("forrest", "Forrest Gump", [
+        ("typewriter", 23, 40, "Life is like a box of"),
+        ("typewriter", 23, 70, "chocolates, you never know"),
+        ("typewriter", 23, 100, "what you're gonna get."),
     ]),
-    ("starwars", "Star Wars: A New Hope", 107, [
-        ("condensed", 39, 70, "May the Force be with you."),
+    ("starwars", "Star Wars: A New Hope", [
+        ("condensed", 39, 100, "May the Force be with you."),
     ]),
-    ("oz", "The Wizard of Oz", 123, [
-        ("book", 40, 48, "There's no place"),
-        ("italic", 45, 91, "like home."),
+    ("oz", "The Wizard of Oz", [
+        ("book", 40, 57, "There's no place"),
+        ("italic", 45, 100, "like home."),
     ]),
-    ("et", "E.T. the Extra-Terrestrial", 106, [
-        ("typewriter", 35, 70, "E.T. phone home."),
+    ("et", "E.T. the Extra-Terrestrial", [
+        ("typewriter", 35, 100, "E.T. phone home."),
     ]),
-    ("terminator", "The Terminator", 116, [
-        ("bold", 72, 82, "I'll be back."),
+    ("terminator", "The Terminator", [
+        ("bold", 72, 104, "I'll be back."),
     ]),
 ]
+
+# Split only the two longest quotations in the wide setting. A break follows
+# the given phrase, so both editions draw exactly the same words.
+WIDE_BREAKS = {"potter": "that show", "forrest": "chocolates,"}
+WIDE_STYLES = {
+    "potter": [("book", 36, 45), ("italic", 39, 89)],
+    "casablanca": [("italic", 47, 86)],
+    "forrest": [("typewriter", 22, 50), ("typewriter", 22, 84)],
+    "starwars": [("condensed", 45, 87)],
+    "oz": [("italic", 45, 86)],
+    "et": [("typewriter", 40, 86)],
+    "terminator": [("bold", 76, 91)],
+}
 
 SVG = "{http://www.w3.org/2000/svg}"
 HREF = "{http://www.w3.org/1999/xlink}href"
@@ -58,13 +71,14 @@ def compact_number(match):
     return f"{float(match.group()):.2f}".rstrip("0").rstrip(".")
 
 
-def shape_line(font_dir, outlines, face, size, baseline, text):
+def shape_line(font_dir, outlines, width, face, size, baseline, text):
     font, variation = FACES[face]
     # A shared 100-unit em lets different lines reuse the same glyph outlines.
-    command = ["hb-view", "-O", "svg", "--margin=0", "--background=none", "--font-size=100"]
+    command = ["hb-view", "-O", "svg", "--ink", "--margin=0", "--background=none", "--font-size=100"]
     if variation:
         command.append(f"--variations={variation}")
     rendered = ET.fromstring(subprocess.check_output([*command, str(font_dir / font), text]))
+    left = (width - float(rendered.attrib["width"]) * size / 100) / 2
     glyph_ids = {}
     for group in rendered.findall(f"{SVG}defs/{SVG}g/{SVG}g"):
         path = group.find(f"{SVG}path")
@@ -83,25 +97,38 @@ def shape_line(font_dir, outlines, face, size, baseline, text):
             placements.append(f'<use xlink:href="#{glyph}" x="{x:.2f}" y="{y:.2f}"/>')
     return (
         f'    <g class="line" aria-label={quoteattr(text)} '
-        f'transform="translate(3 {baseline}) scale({size / 100:g})">\n      '
+        f'transform="translate({left:.2f} {baseline}) scale({size / 100:g})">\n      '
         + "".join(placements) + "\n    </g>"
     )
 
 
-def render(font_dir):
+def wide_lines(key, text):
+    parts = [text]
+    if key in WIDE_BREAKS:
+        start, boundary, end = text.partition(WIDE_BREAKS[key])
+        if not boundary:
+            raise ValueError(f"Missing wide line break for {key}")
+        parts = [start + boundary, end.lstrip()]
+    return [(*style, part) for style, part in zip(WIDE_STYLES[key], parts, strict=True)]
+
+
+def render(font_dir, compact):
     outlines = {}
     slides = []
     transcript = []
-    for index, (key, film, credit_y, lines) in enumerate(FILMS):
+    width, height, credit_y = (384, 153, 137) if compact else (520, 140, 121)
+    for index, (key, film, lines) in enumerate(FILMS):
         full_line = " ".join(line[-1] for line in lines)
         transcript.append(f"{full_line} — {film}.")
+        if not compact:
+            lines = wide_lines(key, full_line)
         slides.append(f'  <g id="{key}" class="slide" opacity="{int(index == 0)}" style="--start:{8*index}s">')
-        slides.extend(shape_line(font_dir, outlines, *line) for line in lines)
-        slides.append(f'    <text class="credit" x="3" y="{credit_y}">{escape(film)}</text>\n  </g>')
+        slides.extend(shape_line(font_dir, outlines, width, *line) for line in lines)
+        slides.append(f'    <text class="credit" text-anchor="middle" x="{width//2}" y="{credit_y}">{escape(film)}</text>\n  </g>')
     defs = [f'    <path id="{glyph}" d="{d}"/>' for d, glyph in outlines.items()]
     return "\n".join([
         '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
-        'xml:lang="en" width="384" height="147" viewBox="0 0 384 147" role="img" aria-labelledby="title transcript">',
+        f'xml:lang="en" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title transcript">',
         '  <title id="title">Movie quotations</title>',
         f'  <desc id="transcript">{escape(" ".join(transcript))}</desc>',
         '''  <style>
@@ -123,7 +150,9 @@ def render(font_dir):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("fonts", type=Path)
-    parser.add_argument("--output", type=Path, default=Path(__file__).resolve().parents[1] / "assets/film-type.svg")
+    parser.add_argument("--output-dir", type=Path, default=Path(__file__).resolve().parents[1] / "assets")
     args = parser.parse_args()
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(render(args.fonts), encoding="utf-8")
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    for name in ("wide", "compact"):
+        output = args.output_dir / f"film-{name}.svg"
+        output.write_text(render(args.fonts, compact=name == "compact"), encoding="utf-8")
