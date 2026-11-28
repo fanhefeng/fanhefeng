@@ -1,6 +1,6 @@
 <p>
   <picture>
-    <img src="https://raw.githubusercontent.com/fanhefeng/fanhefeng/main/assets/signature-en.svg" width="324" alt="Tech Otakus Save the World. Eight keys, one octave. This is for everyone. A good man.">
+    <img src="https://raw.githubusercontent.com/fanhefeng/fanhefeng/main/assets/signature-en.svg?v=film-quotes" width="334" alt="Six rotating English lines, opening with the box of chocolates quotation from Forrest Gump.">
   </picture>
 </p>
 
@@ -30,7 +30,7 @@ Inspired by [Josef Albers's color exercises](https://www.albersfoundation.org/al
 <details>
 <summary>More</summary>
 
-“This is for everyone” is [Tim Berners-Lee's message from the 2012 Olympics](https://www.w3.org/news/2012/this-is-for-everyone-the-tweet-heard-around-the-world/).
+The Forrest Gump and Christopher Robin quotations follow [the wording on xerafun's profile](https://github.com/xerafun/xerafun/blob/4a43c42791f06a1fc3193d59fb3bfb9d42f4dab4/assets/typing-light.svg). “This is for everyone” is [Tim Berners-Lee's message from the 2012 Olympics](https://www.w3.org/news/2012/this-is-for-everyone-the-tweet-heard-around-the-world/).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fanhefeng.vercel.app/api/top-langs/?username=fanhefeng&amp;locale=en&amp;layout=compact&amp;langs_count=5&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=CCBEDD&amp;text_color=C9D1D9">
