@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" width="324" height="32" viewBox="0 0 324 32" role="img" aria-labelledby="title desc">
+  <title id="title">fhf's signature</title>
+  <desc id="desc">Tech Otakus Save the World. Eight keys, one octave. This is for everyone, by Tim Berners-Lee. A good man.</desc>
+  <style>
+    text { font: 600 19px Menlo, Consolas, monospace; fill: #44364f }
+    @media (prefers-color-scheme: dark) { text { fill: #ddd2e5 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .line { animation: read 28s linear infinite }
+      .one { animation-delay: -1.4s }
+      .two { animation-delay: 5.6s }
+      .three { animation-delay: 12.6s }
+      .four { animation-delay: 19.6s }
+    }
+    @keyframes read {
+      0%        { opacity: 1; clip-path: inset(0 100% 0 0) }
+      4%, 22%   { opacity: 1; clip-path: inset(0 0 0 0) }
+      24.99%    { opacity: 1; clip-path: inset(0 100% 0 0) }
+      25%, 100% { opacity: 0; clip-path: inset(0 100% 0 0) }
+    }
+  </style>
+  <text class="line one" x="1" y="22">Tech Otakus Save the World</text>
+  <text class="line two" x="1" y="22" opacity="0">Eight keys, one octave.</text>
+  <text class="line three" x="1" y="22" opacity="0">This is for everyone.</text>
+  <text class="line four" x="1" y="22" opacity="0">A good man.</text>
+</svg>
