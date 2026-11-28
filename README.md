@@ -1,6 +1,6 @@
 <p>
   <picture>
-    <img src="https://raw.githubusercontent.com/fanhefeng/fanhefeng/main/assets/signature-en.svg?v=film-quotes" width="334" alt="Six rotating English lines, opening with the box of chocolates quotation from Forrest Gump.">
+    <img src="https://raw.githubusercontent.com/fanhefeng/fanhefeng/main/assets/quotations.svg" width="334" alt="Six rotating English lines, opening with the box of chocolates quotation from Forrest Gump.">
   </picture>
 </p>
 
